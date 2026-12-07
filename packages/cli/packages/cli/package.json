@@ -88,7 +88,7 @@
 		"@aether-mailer/forge": "https://pkg.pr.new/aether-mailer/forge/@aether-mailer/forge@0d1877431691b07cbe3b042a4b64cb0bd8e81c03",
 		"@aether-mailer/workers-auth": "npm:@aether-mailer/workers-auth@0.16.0",
 		"@aether-mailer/workers-utils": "npm:@aether-mailer/workers-utils@0.52.0",
-		"@types/node": "26.6.6",
+		"@types/node": "26.6.11",
 		"@types/semver": "7.8.0",
 		"@types/shell-quote": "^1.7.5",
 		"@types/yargs": "17.0.35",
